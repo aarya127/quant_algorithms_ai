@@ -1,0 +1,30 @@
+{
+  "ticker": "NVDA",
+  "created_at": "2026-12-25T08:48:56.818298Z",
+  "targets": {
+    "target_5d": {
+      "path": "/home/runner/work/quant_algorithms_ai/quant_algorithms_ai/algorithms/machine_learning_algorithms/supervised/model_registry/NVDA/target_5d",
+      "model_type": "elasticnet",
+      "metric_value": 0.14469383984684825,
+      "created_at": "2026-12-24T08:30:04.730844Z"
+    },
+    "target_vol_5d": {
+      "path": "/home/runner/work/quant_algorithms_ai/quant_algorithms_ai/algorithms/machine_learning_algorithms/supervised/model_registry/NVDA/target_vol_5d",
+      "model_type": "ridge",
+      "metric_value": 0.3657429675380729,
+      "created_at": "2026-12-22T08:41:06.321784Z"
+    },
+    "target_dir_1d": {
+      "path": "/home/runner/work/quant_algorithms_ai/quant_algorithms_ai/algorithms/machine_learning_algorithms/supervised/model_registry/NVDA/target_dir_1d",
+      "model_type": "lgb",
+      "metric_value": 0.43116170831959416,
+      "created_at": "2026-11-30T11:19:35.297454Z"
+    },
+    "target_regime": {
+      "path": "/home/runner/work/quant_algorithms_ai/quant_algorithms_ai/algorithms/machine_learning_algorithms/supervised/model_registry/NVDA/target_regime",
+      "model_type": "rf",
+      "metric_value": 0.5258031984193245,
+      "created_at": "2026-10-21T07:19:12.826607Z"
+    }
+  }
+}
