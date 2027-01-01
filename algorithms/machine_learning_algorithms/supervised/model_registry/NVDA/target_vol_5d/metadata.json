@@ -1,0 +1,26 @@
+{
+  "ticker": "NVDA",
+  "target": "target_vol_5d",
+  "task": "regression",
+  "model_type": "huber",
+  "feature_version": "B",
+  "feature_space": "raw-v2",
+  "trained_before": "2025-12-30",
+  "created_at": "2026-12-31T09:08:35.703818Z",
+  "primary_metric": "ic",
+  "metric_value": 0.375634,
+  "n_features": 10,
+  "metrics": {
+    "mae": 0.010554167388040677,
+    "rmse": 0.019551774309328432,
+    "r2": 0.20721621695029924,
+    "dir_acc": 1.0,
+    "ic": 0.3756342833116198
+  },
+  "cv": {
+    "cv_mean": 0.120497,
+    "cv_beat_frac": 0.625,
+    "n_folds": 8,
+    "stable": true
+  }
+}
